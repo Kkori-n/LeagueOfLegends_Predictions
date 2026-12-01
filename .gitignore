@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Dataset
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Saved models
+*.pkl
+*.joblib
+
+# Environment variables
+.env
