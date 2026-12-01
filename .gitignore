@@ -3,6 +3,7 @@
 
 # Dataset
 data/processed/
+data/intermediate/
 
 # Python
 __pycache__/
