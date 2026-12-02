@@ -1,0 +1,26 @@
+model,fold,accuracy,exploratory
+Majority baseline,1,0.5115454587862107,False
+Logistic regression,1,0.5419601623361477,False
+Random forest,1,0.5333302234454448,False
+Picks + spells,1,0.542053458972804,False
+All features,1,0.5486308718570696,True
+Majority baseline,2,0.5136446331109763,False
+Logistic regression,2,0.5362690675001166,False
+Random forest,2,0.5336567616737417,False
+Picks + spells,2,0.5354293977702104,False
+All features,2,0.549144003358679,True
+Majority baseline,3,0.5155105658441013,False
+Logistic regression,3,0.5358958809534916,False
+Random forest,3,0.5364556607734291,False
+Picks + spells,3,0.5393012081914447,False
+All features,3,0.5590334468442413,True
+Majority baseline,4,0.5143910062042263,False
+Logistic regression,4,0.5421934039277884,False
+Random forest,4,0.5334701684004292,False
+Picks + spells,4,0.5423799972011009,False
+All features,4,0.5551149881046789,True
+Majority baseline,5,0.5200821010402575,False
+Logistic regression,5,0.5450855996641321,False
+Random forest,5,0.5355693427251947,False
+Picks + spells,5,0.5473247189438821,False
+All features,5,0.5635583337220693,True
