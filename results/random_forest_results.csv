@@ -1,0 +1,2 @@
+model,feature_set,evaluation,cv_accuracy_mean,cv_accuracy_std,test_accuracy,precision,recall,f1,improvement_pp
+Random forest,champions,random,0.5367960272208052,0.001142967596079201,0.5369237932640074,0.5357897004955828,0.7499246034139574,0.6250251357329579,2.2287754151792627
